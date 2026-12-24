@@ -1,0 +1,397 @@
+.page {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.eyebrow {
+  font-size: 10.5px;
+  letter-spacing: 0.1em;
+  font-weight: 700;
+  color: #c2410c;
+  margin-bottom: 8px;
+}
+
+.title {
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin: 0 0 10px;
+}
+
+.lead {
+  font-size: 14px;
+  color: #475569;
+  line-height: 1.6;
+  max-width: 600px;
+  margin: 0 0 28px;
+}
+
+/* ===== መመሪያ ካርድ ===== */
+.guide {
+  background: #f1f5f9;
+  border: 1px solid #f97316;
+  border-left-width: 3px;
+  border-radius: 12px;
+  padding: 24px 28px;
+  margin-bottom: 28px;
+}
+
+.guide h2 {
+  font-size: 18px;
+  margin: 0 0 8px;
+}
+
+.guide h3 {
+  font-size: 14.5px;
+  margin: 18px 0 8px;
+}
+
+.guide p {
+  font-size: 12.5px;
+  color: #475569;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.guide ul {
+  margin: 0;
+  padding-left: 20px;
+  font-size: 12.5px;
+  color: #334155;
+  line-height: 1.8;
+}
+
+/* ===== ፎርም ===== */
+.formCard {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 32px 36px;
+}
+
+.label {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.labelSpaced {
+  margin-top: 26px;
+}
+
+.hint {
+  font-size: 11.5px;
+  color: #64748b;
+  margin: 3px 0 10px;
+}
+
+.input {
+  width: 100%;
+  padding: 14px 16px;
+  font-size: 14px;
+  font-family: inherit;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  outline: none;
+  background: #ffffff;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.input:focus {
+  border-color: #f97316;
+  box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.12);
+}
+
+.invalid {
+  border-color: #ef4444;
+}
+
+.fieldError {
+  color: #ef4444;
+  font-size: 12.5px;
+  margin: 8px 0 0;
+}
+
+/* ===== Editor ===== */
+.editor {
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #ffffff;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.editor:focus-within {
+  border-color: #f97316;
+  box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.12);
+}
+
+.editor.invalid {
+  border-color: #ef4444;
+}
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 14px;
+  background: #f1f5f9;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.toolbarButtons {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.toolbarButtons button {
+  background: none;
+  border: none;
+  padding: 6px 8px;
+  border-radius: 6px;
+  color: #475569;
+  cursor: pointer;
+  display: flex;
+}
+
+.toolbarButtons button:hover {
+  background: #e2e8f0;
+  color: #0f172a;
+}
+
+.divider {
+  width: 1px;
+  height: 16px;
+  background: #cbd5e1;
+  margin: 0 6px;
+}
+
+.count {
+  font-size: 11.5px;
+  color: #64748b;
+}
+
+.textarea {
+  display: block;
+  width: 100%;
+  min-height: 240px;
+  padding: 16px;
+  border: none;
+  outline: none;
+  resize: vertical;
+  font-size: 14px;
+  font-family: inherit;
+  line-height: 1.6;
+  background: transparent;
+}
+
+/* ===== AI row ===== */
+.aiRow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 22px;
+}
+
+.aiBtn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 14px;
+  background: #fff7ed;
+  border: 1px solid #fdba74;
+  border-radius: 8px;
+  color: #c2410c;
+  font-size: 13px;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.aiBtn:hover:not(:disabled) {
+  background: #ffedd5;
+}
+
+.aiBtn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.aiNote {
+  font-size: 12px;
+  color: #64748b;
+}
+
+.spin {
+  animation: spin 0.9s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ===== AI Draft Coach ካርድ ===== */
+.coachCard {
+  margin-top: 16px;
+  background: #fff7ed;
+  border: 1px solid #fed7aa;
+  border-left: 3px solid #f97316;
+  border-radius: 10px;
+  padding: 14px 18px;
+}
+
+.coachCardError {
+  background: #fef2f2;
+  border-color: #fecaca;
+  border-left-color: #ef4444;
+}
+
+.coachHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.coachTitle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #9a3412;
+}
+
+.coachCardError .coachTitle {
+  color: #b91c1c;
+}
+
+.coachClose {
+  background: none;
+  border: none;
+  padding: 4px;
+  border-radius: 6px;
+  color: #64748b;
+  cursor: pointer;
+  display: flex;
+}
+
+.coachClose:hover {
+  background: rgba(15, 23, 42, 0.06);
+  color: #0f172a;
+}
+
+.coachList {
+  margin: 0;
+  padding-left: 20px;
+  font-size: 13px;
+  line-height: 1.7;
+  color: #334155;
+}
+
+.coachErrorText {
+  margin: 0;
+  font-size: 13px;
+  color: #b91c1c;
+}
+
+/* ===== Actions ===== */
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 18px;
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.cancelBtn {
+  background: none;
+  border: none;
+  font-size: 13.5px;
+  font-weight: 600;
+  font-family: inherit;
+  color: #0f172a;
+  cursor: pointer;
+  padding: 10px 6px;
+}
+
+.cancelBtn:hover:not(:disabled) {
+  text-decoration: underline;
+}
+
+.postBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #f97316;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 13px 22px;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.postBtn:hover:not(:disabled) {
+  background: #ea580c;
+}
+
+.postBtn:disabled,
+.cancelBtn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* ===== Banners ===== */
+.errorBanner {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #b91c1c;
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-size: 13px;
+  margin-bottom: 22px;
+}
+
+.successBanner {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  color: #15803d;
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-size: 13px;
+  margin-bottom: 22px;
+}
+
+/* ===== ትናንሽ ማያ ገጾች ===== */
+@media (max-width: 760px) {
+  .formCard {
+    padding: 22px 18px;
+  }
+
+  .guide {
+    padding: 18px;
+  }
+
+  .title {
+    font-size: 24px;
+  }
+
+  .aiRow {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+}

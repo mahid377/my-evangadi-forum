@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.*
+!.env.example
+uploads/
+ui-designs/
+dist/
+build/
+*.log
